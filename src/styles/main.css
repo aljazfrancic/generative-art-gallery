@@ -333,6 +333,23 @@ noscript {
   padding-top: calc(16px + env(safe-area-inset-top));
 }
 
+/* The GitHub link takes the theme switch's height, border and round ends, so the pair lines up. */
+.page-controls .icon-btn {
+  width: 2rem;
+  height: 2rem;
+  border-color: var(--line-strong);
+  border-radius: 999px;
+}
+
+.page-controls .icon-btn:hover {
+  border-color: var(--accent);
+}
+
+.page-controls .icon-btn .icon {
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
 .hero {
   padding: clamp(4px, 2vw, 16px) 0 clamp(22px, 4vw, 36px);
   text-align: center;
